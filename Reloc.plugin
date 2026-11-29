@@ -4,4 +4,4 @@
 [Rule]
 DOMAIN,gs-loc.apple.com,REJECT
 DOMAIN,gs-loc-cn.apple.com,REJECT
-DOMAIN,gsp-ssl.ls.apple.com,REJECT
+DOMAIN-SUFFIX,ls.apple.com,REJECT
