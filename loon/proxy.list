@@ -1,0 +1,17 @@
+# Loon remote rules - policy: PROXY
+# Kraken / Krak
+DOMAIN-SUFFIX,kraken.com
+DOMAIN-SUFFIX,kraken.zendesk.com
+# Muse
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+# KAST
+DOMAIN-SUFFIX,kastapi.com
+DOMAIN-SUFFIX,kast.xyz
+# giffgaff
+DOMAIN-SUFFIX,giffgaff.com
+# BIGO LIVE
+DOMAIN-SUFFIX,bigo.tv
+DOMAIN-SUFFIX,bigolive.tv
+DOMAIN-SUFFIX,bigovideo.tv
+DOMAIN,d76lpywogjkvo.cloudfront.net

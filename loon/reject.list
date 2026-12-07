@@ -1,0 +1,4 @@
+# Loon remote rules - policy: REJECT
+# Reloc anti-snapback: only enable while location spoofing (the gsp line breaks Apple Maps)
+DOMAIN-KEYWORD,gs-loc
+DOMAIN-KEYWORD,gsp

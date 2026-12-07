@@ -1,0 +1,29 @@
+# Loon remote rules - policy: DIRECT
+# Fanqie Novel / Hongguo
+DOMAIN-SUFFIX,fanqienovel.com
+DOMAIN-SUFFIX,fqnovel.com
+DOMAIN-SUFFIX,fqnovelpic.com
+DOMAIN-SUFFIX,fqnovelstatic.com
+DOMAIN-SUFFIX,fqnovelvod.com
+DOMAIN-SUFFIX,fqnovelop.com
+DOMAIN-SUFFIX,fqnovel-op.com
+DOMAIN-SUFFIX,fqnovelim.com
+DOMAIN-SUFFIX,fanqieopen.com
+DOMAIN-SUFFIX,fanqieopenpic.com
+DOMAIN-SUFFIX,fanqieopenstatic.com
+DOMAIN-SUFFIX,fanqieopenvod.com
+DOMAIN-SUFFIX,fanqiesdk.com
+DOMAIN-SUFFIX,fanqiesdkpic.com
+DOMAIN-SUFFIX,fanqiesdkstatic.com
+DOMAIN-SUFFIX,fanqiesdkvod.com
+DOMAIN-SUFFIX,fanqiecopyright.com
+DOMAIN-SUFFIX,changdunovel.com
+DOMAIN-SUFFIX,qznovelpic.com
+DOMAIN-SUFFIX,qznovelstatic.com
+DOMAIN-SUFFIX,qznovelvod.com
+DOMAIN-SUFFIX,activity-zhendingtech.com
+DOMAIN-SUFFIX,hongguoduanju.com
+# Kuaishou video/image CDN
+DOMAIN-SUFFIX,yximgs.com
+# Apple IAP test sandbox
+DOMAIN,sandbox.itunes.apple.com
