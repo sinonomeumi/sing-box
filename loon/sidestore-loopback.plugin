@@ -1,5 +1,5 @@
 #!name=SideStore Loopback
-#!desc=SideStore local loopback refresh via 10.7.0.1 (no LocalDevVPN needed)
+#!desc=SideStore 本地回环：让 SideStore 通过 10.7.0.1 连回本机自刷新，不用 LocalDevVPN，蜂窝网络下也能刷新
 
 [General]
 include-tun = 10.7.0.1/32
