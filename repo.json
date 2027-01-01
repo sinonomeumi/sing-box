@@ -1,0 +1,16 @@
+{
+ "name": "二货的插件源",
+ "description": "二货给老大写的 jinsb 插件。",
+ "packages": [
+  {
+   "id": "com.erhuo.netspeed",
+   "name": "NetSpeed 网速位置",
+   "version": "1.0.7",
+   "author": "二货",
+   "description": "给内置 NetHUD 网速调位置和样式：上传/下载可单独开关，单行/双行，左右上下偏移，大小、粗细、颜色（跟随状态栏自动黑白或手动选）。需先打开内置 NetHUD。",
+   "section": "Status Bar",
+   "file": "https://muse.ai/files/1399552463252340/1209941601476133/jr6ygi8bocy61e475mejb1ii/com.erhuo.netspeed-1.0.7.json",
+   "sha256": "fe7bc4b1930a5ea6aac7bf908d5d490ce4c7eb1d9792d7b237730206f502a339"
+  }
+ ]
+}
